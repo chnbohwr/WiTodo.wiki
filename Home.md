@@ -1,9 +1,3 @@
-## TodoList
-
-1. [ ] Front-End CRUD TodoList
-
----
-
 ## 參考連結
 
 1. [AWS多層架構](https://d0.awsstatic.com/whitepapers/International/tw/AWS_Serverless_Multi-Tier_Architectures_TW)
