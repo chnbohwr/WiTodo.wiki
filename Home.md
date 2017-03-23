@@ -8,3 +8,4 @@
 6. [多個進入點的webpack實例](https://github.com/andymac4182/serverless_example/blob/master/src/webpack.config.js)
 7. [手把手入門文章](https://medium.com/@connorleech/deploy-node-js-serverless-framework-app-with-dynamodb-s3-and-cognito-in-10-steps-723d2f4ec08f#.2lmz7kl7z)
 8. [影片：serverless做敏捷開發白板的範例](https://www.youtube.com/playlist?list=PLIIjEI2fYC-BtxWcDeTziRp7cIZVEepB3)
+9. [前端佈署的plugin](https://github.com/serverless/serverless-client-s3/blob/master/index.js)
