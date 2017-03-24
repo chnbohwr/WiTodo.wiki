@@ -10,7 +10,11 @@
 }
 ```
 * Response:
-
+```
+{
+  "statusCode":200
+}
+```
 
 2. Update
 
@@ -25,7 +29,11 @@
 }
 ```
 * Response:
-
+```
+{
+  "statusCode":200
+}
+```
 
 3. Delete
 
@@ -39,7 +47,11 @@
 }
 ```
 * Response:
-
+```
+{
+  "statusCode":200
+}
+```
 
 4. List
 
