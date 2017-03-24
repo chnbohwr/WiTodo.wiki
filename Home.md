@@ -9,3 +9,4 @@
 7. [手把手入門文章](https://medium.com/@connorleech/deploy-node-js-serverless-framework-app-with-dynamodb-s3-and-cognito-in-10-steps-723d2f4ec08f#.2lmz7kl7z)
 8. [影片：serverless做敏捷開發白板的範例](https://www.youtube.com/playlist?list=PLIIjEI2fYC-BtxWcDeTziRp7cIZVEepB3)
 9. [前端佈署的plugin](https://github.com/kevzettler/serverless-client-s3/tree/serverless_1.0_beta_compatibility)
+10. [serverless unit test plugin](https://serverless.com/blog/tdd-serverless/)
