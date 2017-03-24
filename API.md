@@ -16,7 +16,7 @@
 }
 ```
 
-2. Update
+## 2. Update
 
 * URL: https://ney73tbpg9.execute-api.us-east-1.amazonaws.com/dev/todoList/update
 
@@ -35,7 +35,7 @@
 }
 ```
 
-3. Delete
+## 3. Delete
 
 * URL: https://ney73tbpg9.execute-api.us-east-1.amazonaws.com/dev/todoList/delete
 
@@ -53,7 +53,7 @@
 }
 ```
 
-4. List
+## 4. List
 
 * URL: https://ney73tbpg9.execute-api.us-east-1.amazonaws.com/dev/todoList/list
 
