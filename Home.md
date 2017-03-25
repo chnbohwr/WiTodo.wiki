@@ -12,3 +12,4 @@
 10. [serverless unit test plugin](https://serverless.com/blog/tdd-serverless/)
 11. [縮小打包的 plugin1](https://github.com/doapp-ryanp/serverless-plugin-browserify)
 12. [縮小打包的 plugin2](https://github.com/dougmoscrop/serverless-plugin-include-dependencies)
+13. [功能比較多的優化 plugin](https://github.com/FidelLimited/serverless-plugin-optimize)
