@@ -10,4 +10,5 @@
 8. [影片：serverless做敏捷開發白板的範例](https://www.youtube.com/playlist?list=PLIIjEI2fYC-BtxWcDeTziRp7cIZVEepB3)
 9. [前端佈署的plugin](https://github.com/kevzettler/serverless-client-s3/tree/serverless_1.0_beta_compatibility)
 10. [serverless unit test plugin](https://serverless.com/blog/tdd-serverless/)
-11. [加速的 plugin](https://github.com/doapp-ryanp/serverless-plugin-browserify)
+11. [縮小打包的 plugin1](https://github.com/doapp-ryanp/serverless-plugin-browserify)
+12 [縮小打包的 plugin2](https://github.com/dougmoscrop/serverless-plugin-include-dependencies)
