@@ -1,3 +1,7 @@
+## AWS
+### S3
+Bucket Policy Setting: http://s3help.cloudbox.hinet.net/index.php/bucket-policy
+
 ## 參考連結
 
 1. [AWS多層架構](https://d0.awsstatic.com/whitepapers/International/tw/AWS_Serverless_Multi-Tier_Architectures_TW)
