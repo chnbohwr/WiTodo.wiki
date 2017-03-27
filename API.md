@@ -5,7 +5,7 @@
 * Params:
 ```
 {
-  "userId":"001",
+  "userId":1,
   "todo":"制訂API"
 }
 ```
@@ -23,7 +23,7 @@
 * Params:
 ```
 {
-  "userId":"001",
+  "userId":1,
   "todoId":1,
   "todo":"三天內完成API"
 }
@@ -42,7 +42,7 @@
 * Params:
 ```
 {
-  "userId":"001",
+  "userId":1,
   "todoId":1
 }
 ```
@@ -60,7 +60,7 @@
 * Params:
 ```
 {
-  "userId":"001"
+  "userId":1
 }
 ```
 * Response:
