@@ -13,6 +13,7 @@
 ```
 {
   "statusCode":200
+  "message":"Success"/"fail"
 }
 ```
 
