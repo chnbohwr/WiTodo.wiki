@@ -12,8 +12,8 @@
 * Response:
 ```
 {
-  "statusCode":200
-  "message":"Success"/"fail"
+  "statusCode":200,
+  "message":"Success"/"Fail"
 }
 ```
 
@@ -32,7 +32,8 @@
 * Response:
 ```
 {
-  "statusCode":200
+  "statusCode":200,
+  "message":"Success"/"Fail"
 }
 ```
 
@@ -50,7 +51,8 @@
 * Response:
 ```
 {
-  "statusCode":200
+  "statusCode":200,
+  "message":"Success"/"Fail"
 }
 ```
 
