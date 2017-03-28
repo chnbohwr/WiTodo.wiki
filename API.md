@@ -68,8 +68,10 @@
 ```
 * Response:
 ```
-[
-  {"todoId":0,"todo":"制定API"},
-  {"todoId":1,"todo":"serverless 初始架構"}
-]
+{
+  "statusCode":200,
+  "message":"Success"/"Fail",
+  "body":"[{"todoId":0,"todo":"制定API"},
+           {"todoId":1,"todo":"serverless 初始架構"}]"
+}
 ```
