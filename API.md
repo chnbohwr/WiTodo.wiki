@@ -13,7 +13,8 @@
 ```
 {
   "statusCode":200,
-  "message":"Success"/"Fail"
+  "message":"Success"/"Fail",
+  "body":"[]"  
 }
 ```
 
@@ -33,7 +34,8 @@
 ```
 {
   "statusCode":200,
-  "message":"Success"/"Fail"
+  "message":"Success"/"Fail",
+  "body":"[]"
 }
 ```
 
@@ -52,7 +54,8 @@
 ```
 {
   "statusCode":200,
-  "message":"Success"/"Fail"
+  "message":"Success"/"Fail",
+  "body":"[]"
 }
 ```
 
