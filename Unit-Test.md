@@ -35,7 +35,7 @@ module.exports.saveUser = (event, context, callback) => {
 
 這是一個我們常用的寫法，但是如果我們想要測試這支程式會遇到兩個問題
 1. 整個程式依賴於 `db`, `mailer` 兩個套件
-2. 整個程式依賴於 FasS 框架之中(我們還要去模擬lambda event，這可能需要用到第三方套件來幫助我們，例如 `lambda-tester`, `lambda-local`)
+2. 整個程式依賴於 FaaS 框架之中(我們還要去模擬lambda event，這可能需要用到第三方套件來幫助我們，例如 `lambda-tester`, `lambda-local`)
 
 我們現在要做的就是把商業邏輯跟 FaaS 還有 liberary 抽出來，會變成以下的範例
 
