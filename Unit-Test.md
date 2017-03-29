@@ -1,8 +1,8 @@
 使用 serverless 架構 unit test 的時候可能會遇見的問題有以下幾種:
 
-- 每個 serverless 的架構都是集合內的一個獨立點，有可能會做依賴測試或是單獨測試
-- 每個 serverless 的架構都是基於網路，所以比較難模擬在本地端
-- 每個 serverless 的架構可以被用 event-driven 的方式啟動，比較難模擬在本地端
+- 這些我們寫的 lambda function 有可能會做單獨測試，或是好幾個串起來做整合性的測試。
+- 每個 lambda function 都是基於網路，所以比較難模擬在本地端。
+- 有些 lambda function 可以被用 event-driven 的方式啟動，比較難模擬出來。
 
 要讓unit test 可以順利被進行，要思考以下幾點
 
@@ -79,5 +79,5 @@ module.exports.saveUser = (event, context, callback) => {
 };
 ```
 
-現在我們就可以單獨對 user.js 做 unit test，套件就可以用 mock 的方式塞入，確認最後有沒有呼叫即可。
+現在我們就可以單獨對 `user.js` 做 unit test，套件就可以用 mock 的方式塞入，確認最後有沒有呼叫即可。
 
