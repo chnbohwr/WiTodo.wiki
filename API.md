@@ -1,6 +1,6 @@
 ## 1. Create
 
-* URL: https://ney73tbpg9.execute-api.us-east-1.amazonaws.com/dev/todoList/create
+* URL: https://p32yfvgcdc.execute-api.us-east-1.amazonaws.com/dev/todoList/create
 
 * Params:
 ```
@@ -20,7 +20,7 @@
 
 ## 2. Update
 
-* URL: https://ney73tbpg9.execute-api.us-east-1.amazonaws.com/dev/todoList/update
+* URL: https://p32yfvgcdc.execute-api.us-east-1.amazonaws.com/dev/todoList/update
 
 * Params:
 ```
@@ -41,7 +41,7 @@
 
 ## 3. Delete
 
-* URL: https://ney73tbpg9.execute-api.us-east-1.amazonaws.com/dev/todoList/delete
+* URL: https://p32yfvgcdc.execute-api.us-east-1.amazonaws.com/dev/todoList/delete
 
 * Params:
 ```
@@ -61,7 +61,7 @@
 
 ## 4. List
 
-* URL: https://ney73tbpg9.execute-api.us-east-1.amazonaws.com/dev/todoList/list
+* URL: https://p32yfvgcdc.execute-api.us-east-1.amazonaws.com/dev/todoList/list
 
 * Params:
 ```
@@ -76,5 +76,26 @@
   "message":"Success"/"Fail",
   "body":"[{"todoId":0,"todo":"制定API"},
            {"todoId":1,"todo":"serverless 初始架構"}]"
+}
+```
+
+## 5. Login
+
+* URL: https://p32yfvgcdc.execute-api.us-east-1.amazonaws.com/dev/auth/login
+
+* Params:
+```
+{
+  "account":"XXX",
+  "password":"OOO"
+}
+```
+* Response:
+```
+{
+  "statusCode":200,
+  "body":"{
+      "tokenId":"eyJhbGciOiJI..."
+   }"
 }
 ```
