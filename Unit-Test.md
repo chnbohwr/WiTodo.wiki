@@ -1,3 +1,5 @@
+### 教學
+
 使用 serverless 架構 unit test 的時候可能會遇見的問題有以下幾種:
 
 - 這些我們寫的 lambda function 有可能會做單獨測試，或是好幾個串起來做整合性的測試。
@@ -80,4 +82,23 @@ module.exports.saveUser = (event, context, callback) => {
 ```
 
 現在我們就可以單獨對 `user.js` 做 unit test，套件就可以用 mock 的方式塞入，確認最後有沒有呼叫即可。
+
+---
+
+### 測試使用工具介紹
+
+我們使用 [mocha](https://mochajs.org) 來當作 unit test 的框架，原因就是因為 mocha 對於其他套件的整合性高而且簡單使用。[chai](http://chaijs.com/) 提供判斷測試項目是否正確 `expect` 的功能，而 [sinon](http://sinonjs.org/) 幫助我們模擬相依套件的注入。
+
+### 測試撰寫方式
+
+每個 lambda function 都被我們抽成了三個檔案如下，例如 create 這個功能，我們把商業邏輯單獨抽出來變成 `createService.js` ，而 `createApi.js `只負責引用 service 裡面的內容，並沒有商業邏輯在內，測試的內容則是寫在 `create.test.js`內
+
+```
+.
+├── create
+│   ├── create.test.js
+│   ├── createApi.js
+│   └── createService.js
+```
+
 
